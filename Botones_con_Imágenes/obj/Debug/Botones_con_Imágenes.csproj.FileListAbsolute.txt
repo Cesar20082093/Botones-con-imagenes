@@ -1,0 +1,10 @@
+C:\Users\altod\OneDrive\Desktop\Documentos\ITEC\Segundo Parcial\Programacion\Botones_con_Imágenes\bin\Debug\Botones_con_Imágenes.exe.config
+C:\Users\altod\OneDrive\Desktop\Documentos\ITEC\Segundo Parcial\Programacion\Botones_con_Imágenes\bin\Debug\Botones_con_Imágenes.exe
+C:\Users\altod\OneDrive\Desktop\Documentos\ITEC\Segundo Parcial\Programacion\Botones_con_Imágenes\bin\Debug\Botones_con_Imágenes.pdb
+C:\Users\altod\OneDrive\Desktop\Documentos\ITEC\Segundo Parcial\Programacion\Botones_con_Imágenes\obj\Debug\Botones_con_Imágenes.csproj.AssemblyReference.cache
+C:\Users\altod\OneDrive\Desktop\Documentos\ITEC\Segundo Parcial\Programacion\Botones_con_Imágenes\obj\Debug\Botones_con_Imágenes.Form1.resources
+C:\Users\altod\OneDrive\Desktop\Documentos\ITEC\Segundo Parcial\Programacion\Botones_con_Imágenes\obj\Debug\Botones_con_Imágenes.Properties.Resources.resources
+C:\Users\altod\OneDrive\Desktop\Documentos\ITEC\Segundo Parcial\Programacion\Botones_con_Imágenes\obj\Debug\Botones_con_Imágenes.csproj.GenerateResource.cache
+C:\Users\altod\OneDrive\Desktop\Documentos\ITEC\Segundo Parcial\Programacion\Botones_con_Imágenes\obj\Debug\Botones_con_Imágenes.csproj.CoreCompileInputs.cache
+C:\Users\altod\OneDrive\Desktop\Documentos\ITEC\Segundo Parcial\Programacion\Botones_con_Imágenes\obj\Debug\Botones_con_Imágenes.exe
+C:\Users\altod\OneDrive\Desktop\Documentos\ITEC\Segundo Parcial\Programacion\Botones_con_Imágenes\obj\Debug\Botones_con_Imágenes.pdb
